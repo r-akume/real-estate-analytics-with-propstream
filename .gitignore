@@ -1,0 +1,13 @@
+# Keep source property/contact data and local runtime files out of Git.
+data/
+raw/
+*.csv
+!results/verified_metrics.csv
+*.parquet
+*.xlsx
+*.dbc
+*.ipynb
+.env
+__pycache__/
+.ipynb_checkpoints/
+
