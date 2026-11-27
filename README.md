@@ -36,6 +36,22 @@ Priority A/B leads represent **31.5% of eligible leads** (146/463) and **14.6% o
 
 Within the updated ZIP summary, **43201 has 5 Priority A leads**, followed by **43232 with 4** and **43204 with 3**. ZIP **43207 contains 15 Priority A/B leads**, and **43211 contains 12**. These observations describe this export, not the entire housing market.
 
+## Power BI Dashboard
+
+I connected Power BI directly to the Databricks SQL warehouse
+to visualize the ranked property leads and ZIP-level summaries.
+
+![Power BI executive overview](images/power-bi-executive-overview.PNG)
+
+The Executive Overview shows 463 eligible leads, including
+26 Priority A and 120 Priority B leads, 92 leads with direct
+distress signals, and an average lead score of 54.4.
+
+The Lead Details page supports filtering by priority tier,
+ZIP code, research signal, and mailing flag. I verified that
+Priority B with the mailing flag set to True returns 119 leads.
+The mailing flag reflects “Do Not Mail = NO” in the source data.
+
 ## Pipeline
 
 | Stage | Output | Purpose |
@@ -122,4 +138,4 @@ The analysis reference date is **August 29, 2026**, derived from the maximum sou
 - `docs/`: methodology, validation evidence, and publication checklist.  
 - `results/verified_metrics.csv`: aggregate results transcribed from the confirmed Databricks outputs.
 
-No raw property export, owner contact data, property-level financial results, or saved notebook outputs are included. Reproduction of the exact results requires the original authorized data. The existing dashboard was not revalidated after the final eligibility change and is not presented here as a verified deliverable.
+No raw property export, owner contact data, property-level financial results, or saved notebook outputs are included. Reproduction of the exact results requires the original authorized data. 
